@@ -1,0 +1,195 @@
+/* ── Root variables (add these to your global CSS) ── */
+:root {
+  --orange-primary: #E85D04;
+  --orange-secondary: #D35400;
+  --orange-accent: #FFD60A;
+  --text-light: #FFF3E0;
+  --text-white: #FFFFFF;
+  --font-display: "Playfair Display", serif;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3.5rem;
+}
+
+/* ── Footer with modern orange gradient ── */
+.footer {
+  background: linear-gradient(135deg, var(--orange-primary) 0%, var(--orange-secondary) 100%);
+  color: var(--text-light);
+  padding-top: var(--space-xl);
+  border-top: 4px solid var(--orange-accent);
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ── Brand ── */
+.footer__logo {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-white);
+  letter-spacing: -0.02em;
+}
+
+.footer__logo-dot {
+  color: var(--orange-accent);
+}
+
+.footer__tagline {
+  margin-top: var(--space-xs);
+  max-width: 28ch;
+  font-size: 0.95rem;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: var(--space-sm);
+}
+
+.footer__socials a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-white);
+  transition: all 0.25s ease;
+}
+
+.footer__socials a:hover {
+  background: var(--text-white);
+  color: var(--orange-primary);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  border-color: var(--text-white);
+}
+
+/* ── Columns ── */
+.footer__col h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: var(--text-white);
+  margin-bottom: var(--space-sm);
+  opacity: 0.9;
+  border-left: 3px solid var(--orange-accent);
+  padding-left: 0.75rem;
+}
+
+.footer__col a,
+.footer__col p {
+  display: block;
+  font-size: 0.92rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-light);
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease, padding-left 0.25s ease;
+  line-height: 1.7;
+}
+
+.footer__col a:hover {
+  color: var(--orange-accent);
+  padding-left: 0.35rem;
+}
+
+.footer__hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.85rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+}
+
+.footer__hours-row:last-child {
+  border-bottom: none;
+}
+
+.footer__hours-row span:last-child {
+  color: var(--orange-accent);
+  font-weight: 600;
+}
+
+/* ── Bottom bar ── */
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: var(--space-md) 0;
+  font-size: 0.8rem;
+  opacity: 0.8;
+  color: var(--text-light);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 0.5rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 860px) {
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    text-align: center;
+  }
+  
+  .footer__bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .footer__socials {
+    justify-content: center;
+  }
+  
+  .footer__brand {
+    text-align: center;
+  }
+  
+  .footer__tagline {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .footer__col h4 {
+    border-left: none;
+    padding-left: 0;
+    text-align: center;
+  }
+  
+  .footer__col a,
+  .footer__col p {
+    text-align: center;
+  }
+  
+  .footer__col a:hover {
+    padding-left: 0;
+  }
+  
+  .footer__hours-row {
+    justify-content: center;
+    gap: 1.5rem;
+  }
+}

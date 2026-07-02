@@ -1,0 +1,172 @@
+.ticket {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.ticket__image-wrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--ash-light);
+}
+
+.ticket__image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.ticket:hover .ticket__image-wrap img {
+  transform: scale(1.06);
+}
+
+.ticket__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--ember);
+  color: var(--white);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+}
+
+.ticket__spicy {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: var(--charcoal);
+  color: var(--ember-light);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+}
+
+/* Perforated "tear line" between photo and ticket stub */
+.ticket__perforation {
+  height: 0;
+  border-top: 2px dashed var(--line-strong);
+  position: relative;
+  margin: 0 var(--space-sm);
+}
+
+.ticket__perforation::before,
+.ticket__perforation::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--cream);
+}
+
+.ticket__perforation::before {
+  left: -24px;
+}
+
+.ticket__perforation::after {
+  right: -24px;
+}
+
+.ticket__body {
+  padding: var(--space-sm) var(--space-sm) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 1;
+}
+
+.ticket__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-sm);
+}
+
+.ticket__name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.ticket__price {
+  font-family: var(--font-mono);
+  color: var(--ember-dark);
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.ticket__desc {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  flex: 1;
+  line-height: 1.5;
+}
+
+/* ─── 🟧 UPDATED: "Send order" button with orange border ─── */
+.ticket__cta {
+  margin-top: var(--space-xs);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  border: 2px solid var(--ember);      /* ← Orange border */
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.9rem;
+  transform: rotate(-1deg);
+  transition: background 0.25s ease,
+              color 0.25s ease,
+              transform 0.25s ease,
+              border-color 0.25s ease,
+              box-shadow 0.25s ease;
+  align-self: flex-start;
+  text-decoration: none;
+  background: transparent;
+  color: var(--ember);                 /* ← Orange text */
+}
+
+.ticket__cta-stamp {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ticket__cta-sub {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  transition: color 0.25s ease;
+}
+
+.ticket__cta:hover {
+  background: var(--ember);
+  border-color: var(--ember);
+  color: var(--white);
+  transform: rotate(0deg) scale(1.03);
+  box-shadow: 0 4px 16px rgba(196, 90, 60, 0.3);
+}
+
+.ticket__cta:hover .ticket__cta-sub {
+  color: rgba(255, 255, 255, 0.75);
+}

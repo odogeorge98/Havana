@@ -1,0 +1,67 @@
+/* ==========================================================================
+   EMBER & ASH — DESIGN TOKENS
+   Palette: warm charcoal + burnt ember orange + ash neutrals
+   ========================================================================== */
+
+:root {
+  /* ---- Color: Ember (primary orange) ---- */
+  --ember: #E85D1F;
+  --ember-dark: #C64510;
+  --ember-light: #FF8A4C;
+  --ember-tint: #FBE4D6;
+
+  /* ---- Color: Ash / Charcoal (secondary) ---- */
+  --charcoal: #221F1D;
+  --charcoal-soft: #322D2A;
+  --ash: #8A8078;
+  --ash-light: #EFE9E2;
+  --ash-lighter: #F5F1EB;
+
+  /* ---- Color: Base ---- */
+  --cream: #FBF7F1;
+  --white: #FFFDFB;
+  --line: rgba(34, 31, 29, 0.12);
+  --line-strong: rgba(34, 31, 29, 0.22);
+
+  /* ---- Semantic text ---- */
+  --text-primary: var(--charcoal);
+  --text-secondary: #5C554F;
+  --text-on-dark: #F5EFE7;
+  --text-on-dark-soft: #C9BFB4;
+
+  /* ---- Type ---- */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+
+  /* ---- Type scale ---- */
+  --fs-hero: clamp(2.6rem, 5.5vw, 5rem);
+  --fs-h1: clamp(2.2rem, 4vw, 3.4rem);
+  --fs-h2: clamp(1.7rem, 2.8vw, 2.4rem);
+  --fs-h3: clamp(1.25rem, 1.8vw, 1.6rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-label: 0.78rem;
+
+  /* ---- Spacing ---- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.75rem;
+  --space-lg: 3rem;
+  --space-xl: 5rem;
+  --space-2xl: 8rem;
+
+  /* ---- Radius ---- */
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 28px;
+
+  /* ---- Shadow ---- */
+  --shadow-sm: 0 2px 8px rgba(34, 31, 29, 0.08);
+  --shadow-md: 0 12px 32px rgba(34, 31, 29, 0.14);
+  --shadow-ember: 0 10px 26px rgba(232, 93, 31, 0.32);
+
+  /* ---- Layout ---- */
+  --container-max: 1200px;
+  --nav-height: 76px;
+}
